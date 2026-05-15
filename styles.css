@@ -1,0 +1,177 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+body {
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    justify-content: center;
+
+    width: 100%;
+    padding: 20px;
+    min-height: 100vh;
+    background-color: rgb(219, 219, 219);
+}
+
+.top-list {
+    width: 100%;
+    display: flex;
+    max-width: 1080px;
+    align-items: center;
+    justify-content: end;
+}
+
+.top-list ul {
+    gap: 24px;
+    display: flex;
+    font-size: 14px;
+    list-style: none;
+    margin-bottom: 10px;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    width: 100%;
+    max-width: 1080px;
+    padding: 16px 20px;
+    border-radius: 20px;
+    background-color: white;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: 500;
+}
+
+.nav-list {
+    gap: 20px;
+    display: flex;
+    align-items: center;
+}
+
+.nav-list a {
+    font-size: 16px;
+    text-decoration: none;
+    color: rgb(45, 45, 45);
+}
+
+.menu {
+    display: none;
+}
+
+.header-cta {
+    border: none;
+    color: white;
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 20px;
+    background-color: rgb(51, 125, 228);
+}
+
+main {
+    margin-top: 60px;
+    max-width: 1080px;
+
+    gap: 20px;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+}
+
+.card {
+    width: 250px;
+    padding: 20px;
+    border-radius: 20px;
+    background-color: white;
+
+    gap: 16px;
+    display: flex;
+    flex-direction: column;
+}
+
+.card .icon {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.card .icon1 {
+    width: 45px;
+    height: 45px;
+    padding: 5px;
+    border-radius: 10px;
+    background-color: rgba(127, 255, 212, 0.5);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card .icon2 {
+    width: 30px;
+    height: 30px;
+    padding: 5px;
+    border-radius: 20px;
+    background-color: rgba(215, 215, 215, 0.5);
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.card h1 {
+    font-size: 30px;
+    font-weight: 500;
+    line-height: 1.2;
+    color: rgb(45, 45, 45);
+}
+
+.card p {
+    font-size: 14px;
+    font-weight: 400;
+    color: rgb(105, 105, 105);
+}
+
+.card button {
+    border: none;
+    font-size: 16px;
+    padding: 10px 24px;
+    border-radius: 20px;
+    background-color: rgba(215, 215, 215, 0.5);
+}
+
+@media screen and (max-width: 620px) {
+    .nav-list {
+        display: none;
+    }
+
+    .menu {
+        display: flex;
+    }
+}
+
+@media screen and (max-width: 560px) {
+    .logo {
+        font-size: 20px;
+    }
+
+    main {
+        margin-top: 40px;
+    }
+
+    .card {
+        width: 100%;
+    }
+
+    .card h1 {
+        font-size: 24px;
+    }
+}
